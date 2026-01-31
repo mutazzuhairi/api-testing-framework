@@ -1,0 +1,46 @@
+{
+  "name": "api-testing-framework",
+  "version": "1.0.0",
+  "description": "Modern API Testing Framework with TypeScript, Jest, and advanced features",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "cross-env NODE_ENV=test jest",
+    "test:dev": "cross-env TEST_ENV=dev npm test",
+    "test:staging": "cross-env TEST_ENV=staging npm test",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:verbose": "jest --verbose",
+    "build": "tsc",
+    "clean": "rm -rf dist coverage test-report.html test.log",
+    "lint": "echo 'Linting not configured yet'",
+    "pretest": "npm run clean"
+  },
+  "keywords": [
+    "api",
+    "testing",
+    "framework",
+    "typescript",
+    "jest",
+    "automation",
+    "ci-cd"
+  ],
+  "author": "Mutaz Zuhairi",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.5",
+    "@types/supertest": "^6.0.2",
+    "axios": "^1.7.9",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.7",
+    "jest": "^29.7.0",
+    "jest-html-reporter": "^3.10.2",
+    "joi": "^17.13.3",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
